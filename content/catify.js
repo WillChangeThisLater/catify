@@ -1,12 +1,12 @@
 const catImagePool = [
-  "https://placekitten.com/400/300",
-  "https://placekitten.com/401/401",
-  "https://placekitten.com/402/302",
-  "https://placekitten.com/403/303",
-  "https://placekitten.com/404/304",
-  "https://placekitten.com/405/305",
-  "https://placekitten.com/406/306",
-  "https://placekitten.com/407/307"
+  "https://placecats.com/400/300",
+  "https://placecats.com/401/401",
+  "https://placecats.com/402/302",
+  "https://placecats.com/403/303",
+  "https://placecats.com/404/304",
+  "https://placecats.com/405/305",
+  "https://placecats.com/406/306",
+  "https://placecats.com/407/307"
 ];
 
 const pickCatUrl = () => catImagePool[Math.floor(Math.random() * catImagePool.length)];
