@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Catify",
+  "version": "1.0",
+  "description": "Replace every image and image-like background with a friendly cat.",
+  "action": {
+    "default_title": "Catify page images"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/catify.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": ["<all_urls>"]
+}
